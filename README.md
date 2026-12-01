@@ -48,13 +48,13 @@ Screens and button names differ between Android versions and phone brands.
 
 ## Version history
 
-| Version | Date        | What changed                                                                                                        | Size   | Checked on a phone          |
-| ------- | ----------- | ------------------------------------------------------------------------------------------------------------------- | ------ | --------------------------- |
-| 0.1.5   | 28 Nov 2026 | Trip times, Timeline layout, metro and bus fixes, map credit on trip maps, screen fixes, faster downloads, privacy. | 185 MB | In part, development build  |
-| 0.1.4   | 26 Nov 2026 | Terms of service and an updated privacy policy.                                                                     | 185 MB | No, PC only                 |
-| 0.1.3   | 26 Nov 2026 | Map, timeline and typing fixes; cost per km on Fuel.                                                                | 185 MB | No, PC and partly emulators |
-| 0.1.2   | 25 Nov 2026 | Start without a vehicle; replay and trip changes; backup fixes.                                                     | 185 MB | No, PC only                 |
-| 0.1.1   | 24 Nov 2026 | First public download; fixes a crash at start and Microsoft sign-in.                                                | 185 MB | Yes, Pixel 7 Pro            |
+| Version | Date        | What changed                                                                                                   | Size   | Checked on a phone          |
+| ------- | ----------- | -------------------------------------------------------------------------------------------------------------- | ------ | --------------------------- |
+| 0.1.5   | 1 Dec 2026  | Flights, trip times and replay, Timeline layout, metro and bus fixes, screen fixes, faster downloads, privacy. | 185 MB | In part, development build  |
+| 0.1.4   | 26 Nov 2026 | Terms of service and an updated privacy policy.                                                                | 185 MB | No, PC only                 |
+| 0.1.3   | 26 Nov 2026 | Map, timeline and typing fixes; cost per km on Fuel.                                                           | 185 MB | No, PC and partly emulators |
+| 0.1.2   | 25 Nov 2026 | Start without a vehicle; replay and trip changes; backup fixes.                                                | 185 MB | No, PC only                 |
+| 0.1.1   | 24 Nov 2026 | First public download; fixes a crash at start and Microsoft sign-in.                                           | 185 MB | Yes, Pixel 7 Pro            |
 
 Full notes for each version are under [Releases](../../releases).
 
@@ -63,12 +63,13 @@ Full notes for each version are under [Releases](../../releases).
 Each release page shows the SHA-256 of its APK. To compare on Windows, run this in PowerShell, in the folder with the file:
 
 ```powershell
-Get-FileHash .\RoamTrail-0.1.4.apk -Algorithm SHA256
+Get-FileHash .\RoamTrail-0.1.5.apk -Algorithm SHA256
 ```
 
 The result must match the line for your version (capital or small letters do not matter):
 
 ```text
+503b12b19380cbb306f43ad5c84193a5998fecca129eac97e2ee51c2da2faaf1  RoamTrail-0.1.5.apk
 eaea53f5971ec511e580bc40207a14aa5595009e6edc050ba77dc59ab4665c9d  RoamTrail-0.1.4.apk
 859b009861bec2fee91a4a07d5a3307c83941a7187b9708d7786679dabae8d1e  RoamTrail-0.1.3.apk
 3750c41f2c72b3f7a3b0c9d3adc5d4156f90648ffae5bc08d5e9c895fc8a737b  RoamTrail-0.1.2.apk
