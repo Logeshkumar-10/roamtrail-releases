@@ -14,7 +14,7 @@ Everything below is stored on your phone, in the app's own database. Android Aut
 - **What is worked out from your points:** journeys, the cleared fog map, covered roads and railway lines, how often you used each road, and walking and explored-area totals.
 - **What you enter:**
   - vehicles, including an optional registration number
-  - an optional profile: your name (to greet you), date of birth (only to show your age on the profile page) and sex (no feature uses it yet)
+  - an optional profile: your name (to greet you), and date of birth (only to show your age on the profile page)
   - fuel fills (with the position at that moment, if you leave "Save the location" on)
   - notes, as text only
   - trips, home zones and never-record zones
@@ -33,6 +33,7 @@ Only to run the app's own features: drawing your trips and fog map, working out 
 - **Notifications:** the recording notification and the reminders you switch on.
 - **Camera or a picture you choose:** only when you scan a receipt.
 - **Microphone:** only while you dictate a note.
+- **Network access, and a service that keeps recording** (also after the phone restarts): these do not ask you.
 
 ## How long it is kept
 
@@ -42,12 +43,12 @@ You can stop recording at any time. Settings > Storage > Delete my data removes 
 
 ## What leaves the phone
 
-- **Your own backup (only if you sign in).** Your recorded data, vehicles, profile and settings go to your own OneDrive app folder (Microsoft account) or your own Google Drive hidden app-data folder (Google account). The app can see only its own folder. The files are protected by your account. Sign out, or revoke access in your account settings, to stop it.
+- **Your own backup (only if you sign in).** Your recorded data, vehicles, profile and settings go to your own OneDrive app folder (Microsoft account) or your own Google Drive hidden app-data folder (Google account). The app can see only its own folder. The files are protected by your account. Sign out, or revoke access in your account settings, to stop it. Signing out does not remove the permission you gave Google; remove it in your Google account.
 - **Map tiles.** While the map is on screen, the app downloads map tiles from OpenFreeMap. The requests show which part of the map you are looking at, plus your IP address.
 - **OpenStreetMap services:**
-  - **Nominatim:** a place name you search for. With Travel mode on (it is off by default), your approximate position, about once every 30 minutes, to learn which town you are in.
+  - **Nominatim:** a place name you search for. With Travel mode on (it is off by default) and you outside your tracked places, your approximate position, at most once every 30 minutes, to learn which town you are in. If you accept a suggested town, its OpenStreetMap number, to get its outline.
   - **Overpass:** the area of a city you chose to track, to download its roads and railway lines.
-  - Neither service receives your recorded trips.
+  - Neither service receives your recorded trips. If you set another server in Settings, these requests go to that server instead.
 - **Signing in.** Microsoft or Google handles your password; the app never sees it. Any sign-in token the app keeps is in the phone's secure storage.
 - **App name and version** are sent with OpenStreetMap requests, as those services require.
 - Microsoft, Google, OpenFreeMap and the OpenStreetMap servers handle what they receive under their own privacy policies. They may process it outside your country.

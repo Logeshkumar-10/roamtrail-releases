@@ -6,7 +6,7 @@ A personal travel tracker for Android. RoamTrail records where you go, clears a 
 
 <!-- Hero image goes here (release phase R3). -->
 
-This page has the app's downloads, release notes and privacy policy. The app is not on Google Play.
+This page has the app's downloads, release notes, [privacy policy](PRIVACY.md), [terms of service](TERMS.md) and [how to delete your data](DELETE-DATA.md). The app is not on Google Play.
 
 **For ages 18 and over.** The terms of service are shown in the app, on the first screen and in Settings > About. Starting the app means you agree to them.
 
@@ -48,12 +48,13 @@ Screens and button names differ between Android versions and phone brands.
 
 ## Version history
 
-| Version | Date        | What changed                                                         | Size   | Checked on a phone          |
-| ------- | ----------- | -------------------------------------------------------------------- | ------ | --------------------------- |
-| 0.1.4   | 26 Nov 2026 | Terms of service and an updated privacy policy.                      | 185 MB | No, PC only                 |
-| 0.1.3   | 26 Nov 2026 | Map, timeline and typing fixes; cost per km on Fuel.                 | 185 MB | No, PC and partly emulators |
-| 0.1.2   | 25 Nov 2026 | Start without a vehicle; replay and trip changes; backup fixes.      | 185 MB | No, PC only                 |
-| 0.1.1   | 24 Nov 2026 | First public download; fixes a crash at start and Microsoft sign-in. | 185 MB | Yes, Pixel 7 Pro            |
+| Version | Date        | What changed                                                                                                        | Size   | Checked on a phone          |
+| ------- | ----------- | ------------------------------------------------------------------------------------------------------------------- | ------ | --------------------------- |
+| 0.1.5   | 28 Nov 2026 | Trip times, Timeline layout, metro and bus fixes, map credit on trip maps, screen fixes, faster downloads, privacy. | 185 MB | In part, development build  |
+| 0.1.4   | 26 Nov 2026 | Terms of service and an updated privacy policy.                                                                     | 185 MB | No, PC only                 |
+| 0.1.3   | 26 Nov 2026 | Map, timeline and typing fixes; cost per km on Fuel.                                                                | 185 MB | No, PC and partly emulators |
+| 0.1.2   | 25 Nov 2026 | Start without a vehicle; replay and trip changes; backup fixes.                                                     | 185 MB | No, PC only                 |
+| 0.1.1   | 24 Nov 2026 | First public download; fixes a crash at start and Microsoft sign-in.                                                | 185 MB | Yes, Pixel 7 Pro            |
 
 Full notes for each version are under [Releases](../../releases).
 
@@ -84,14 +85,21 @@ For a newer version, use the checksum on its release page.
   - Microsoft accounts can back up to OneDrive.
   - Google Drive backup currently works only for accounts the developer has added, because the Google sign-in is still in testing.
   - Without a backup, everything stays on the phone only.
-- **Map data:** © OpenStreetMap contributors (ODbL). Map tiles by OpenFreeMap © OpenMapTiles.
+- **Map data:** © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors (ODbL). Map tiles by [OpenFreeMap](https://openfreemap.org) © [OpenMapTiles](https://www.openmaptiles.org/).
 - **Also used:** OpenStreetMap Nominatim and Overpass, MapLibre, Google ML Kit, the Inter and Plus Jakarta Sans fonts (SIL OFL 1.1), Tabler Icons (MIT) and Material Design Icons (Apache 2.0). All library licences are listed in the app under Settings > About.
 
 ## Privacy
 
 There is no RoamTrail server, and RoamTrail adds no analytics or advertising. Google ML Kit, used to read receipts, sends diagnostics to Google. Read the full **[privacy policy](PRIVACY.md)**.
 
-<!-- Links to website pages go here (release phase R5). -->
+## Website
+
+More about the app is at **[roamtrail.in](https://roamtrail.in/)**:
+
+- [Features](https://roamtrail.in/features/)
+- [User guides](https://roamtrail.in/docs/)
+- [Download](https://roamtrail.in/download/)
+- [Support](https://roamtrail.in/support/)
 
 ## Contact
 
