@@ -43,6 +43,7 @@ Screens and button names differ between Android versions and phone brands.
 
 - **"Install unknown apps":** Android blocks installs from a browser or file manager until you allow it. When the message appears, open the settings it offers, turn the permission on for that app, then open the APK again. You can turn it off afterwards.
 - **Play Protect warning:** Play Protect may say it has not seen this app before, with the choices **Scan app** and **Don't install app**. Choose **Scan app** and follow the result. Only install a file downloaded from this page.
+- **"App not installed as package appears to be invalid":** the downloaded file may be damaged, even when its size looks right. Delete it, download it again on a stable connection and wait for the download to finish. If it fails again, try another browser. You do not need to uninstall RoamTrail; uninstalling deletes the trips stored on the phone.
 - **Recording stops by itself:** some phone brands stop apps to save battery. In RoamTrail, open Settings > Tracking, use **Open battery settings** or **Open app settings**, and let RoamTrail run in the background. Some brands add extra switches, for example Autostart or Sleeping apps.
 - **Nothing is recorded:** check that location access is **Allow all the time** and that you tapped **Start tracking**.
 
