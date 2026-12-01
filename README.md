@@ -31,7 +31,7 @@ This page has the app's downloads, release notes, [privacy policy](PRIVACY.md), 
 3. Google Play Protect may warn you or offer to scan the app, because it is not from the Play Store. See [Troubleshooting](#troubleshooting).
 4. Open RoamTrail and follow the four setup screens. Nothing is recorded until you tap **Start tracking**.
 
-Android 7.0 or newer is needed. The download is large (about 185 MB) because one file holds the app for every kind of phone processor.
+Android 7.0 or newer and a 64-bit ARM processor (arm64-v8a) are needed; most recent phones have one. The download is about 60 MB. From 0.1.6, 32-bit phones are not supported; [0.1.5](../../releases/tag/v0.1.5) is the last version for them.
 
 ## Update
 
@@ -51,6 +51,7 @@ Screens and button names differ between Android versions and phone brands.
 
 | Version | Date        | What changed                                                                                                   | Size   | Checked on a phone          |
 | ------- | ----------- | -------------------------------------------------------------------------------------------------------------- | ------ | --------------------------- |
+| 0.1.6   | 1 Dec 2026  | Smaller download, for 64-bit ARM phones only.                                                                  | 60 MB  | No, not yet                 |
 | 0.1.5   | 1 Dec 2026  | Flights, trip times and replay, Timeline layout, metro and bus fixes, screen fixes, faster downloads, privacy. | 185 MB | In part, development build  |
 | 0.1.4   | 26 Nov 2026 | Terms of service and an updated privacy policy.                                                                | 185 MB | No, PC only                 |
 | 0.1.3   | 26 Nov 2026 | Map, timeline and typing fixes; cost per km on Fuel.                                                           | 185 MB | No, PC and partly emulators |
