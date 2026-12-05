@@ -50,15 +50,15 @@ Screens and button names differ between Android versions and phone brands.
 
 ## Version history
 
-| Version | Date        | What changed                                                                                                   | Size   | Checked on a phone          |
-| ------- | ----------- | -------------------------------------------------------------------------------------------------------------- | ------ | --------------------------- |
-| 0.1.7   | 4 Dec 2026  | Updated software packages. No new features.                                                                    | 60 MB  | No, not yet                 |
-| 0.1.6   | 1 Dec 2026  | Smaller download, for 64-bit ARM phones only.                                                                  | 60 MB  | In part: installs, opens    |
-| 0.1.5   | 1 Dec 2026  | Flights, trip times and replay, Timeline layout, metro and bus fixes, screen fixes, faster downloads, privacy. | 185 MB | In part, development build  |
-| 0.1.4   | 26 Nov 2026 | Terms of service and an updated privacy policy.                                                                | 185 MB | No, PC only                 |
-| 0.1.3   | 26 Nov 2026 | Map, timeline and typing fixes; cost per km on Fuel.                                                           | 185 MB | No, PC and partly emulators |
-| 0.1.2   | 25 Nov 2026 | Start without a vehicle; replay and trip changes; backup fixes.                                                | 185 MB | No, PC only                 |
-| 0.1.1   | 24 Nov 2026 | First public download; fixes a crash at start and Microsoft sign-in.                                           | 185 MB | Yes, Pixel 7 Pro            |
+| Version | Date        | What changed                                                                                                   | Size   | Checked on a phone           |
+| ------- | ----------- | -------------------------------------------------------------------------------------------------------------- | ------ | ---------------------------- |
+| 0.1.7   | 4 Dec 2026  | Updated software packages. No new features.                                                                    | 60 MB  | In part: update, map, backup |
+| 0.1.6   | 1 Dec 2026  | Smaller download, for 64-bit ARM phones only.                                                                  | 60 MB  | In part: installs, opens     |
+| 0.1.5   | 1 Dec 2026  | Flights, trip times and replay, Timeline layout, metro and bus fixes, screen fixes, faster downloads, privacy. | 185 MB | In part, development build   |
+| 0.1.4   | 26 Nov 2026 | Terms of service and an updated privacy policy.                                                                | 185 MB | No, PC only                  |
+| 0.1.3   | 26 Nov 2026 | Map, timeline and typing fixes; cost per km on Fuel.                                                           | 185 MB | No, PC and partly emulators  |
+| 0.1.2   | 25 Nov 2026 | Start without a vehicle; replay and trip changes; backup fixes.                                                | 185 MB | No, PC only                  |
+| 0.1.1   | 24 Nov 2026 | First public download; fixes a crash at start and Microsoft sign-in.                                           | 185 MB | Yes, Pixel 7 Pro             |
 
 Full notes for each version are under [Releases](../../releases).
 
