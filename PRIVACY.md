@@ -1,6 +1,6 @@
 # RoamTrail privacy policy
 
-Last updated: 27 November 2026.
+Last updated: 6 December 2026.
 
 ## Who we are
 
@@ -29,7 +29,7 @@ Only to run the app's own features: drawing your trips and fog map, working out 
 
 ## Permissions
 
-- **Location, including "Allow all the time":** to record trips while the phone is locked.
+- **Location, including "Allow all the time":** to record trips while the phone is locked. Two optional features also use it in the background, and both are off until you turn them on: Travel mode (see What leaves the phone), and the "Log fuel?" reminder, which compares your recorded stops with places where you logged fuel, on the phone only.
 - **Notifications:** the recording notification and the reminders you switch on.
 - **Camera or a picture you choose:** only when you scan a receipt.
 - **Microphone:** only while you dictate a note.
@@ -46,7 +46,7 @@ You can stop recording at any time. Settings > Storage > Delete my data removes 
 - **Your own backup (only if you sign in).** Your recorded data, vehicles, profile and settings go to your own OneDrive app folder (Microsoft account) or your own Google Drive hidden app-data folder (Google account). The app can see only its own folder. The files are protected by your account. Sign out, or revoke access in your account settings, to stop it. Signing out does not remove the permission you gave Google; remove it in your Google account.
 - **Map tiles.** While the map is on screen, the app downloads map tiles from OpenFreeMap. The requests show which part of the map you are looking at, plus your IP address.
 - **OpenStreetMap services:**
-  - **Nominatim:** a place name you search for. With Travel mode on (it is off by default) and you outside your tracked places, your approximate position, at most once every 30 minutes, to learn which town you are in. If you accept a suggested town, its OpenStreetMap number, to get its outline.
+  - **Nominatim:** a place name you search for. With Travel mode on (it is off by default) and you outside your tracked places, your approximate position, at most once every 30 minutes, also from the background while the app is closed, to learn which town you are in. If you accept a suggested town, its OpenStreetMap number, to get its outline.
   - **Overpass:** the area of a city you chose to track, to download its roads and railway lines.
   - Neither service receives your recorded trips. If you set another server in Settings, these requests go to that server instead.
 - **Signing in.** Microsoft or Google handles your password; the app never sees it. Any sign-in token the app keeps is in the phone's secure storage.
