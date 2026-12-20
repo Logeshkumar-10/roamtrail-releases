@@ -1,6 +1,6 @@
 # RoamTrail privacy policy
 
-Last updated: 6 December 2026.
+Last updated: 12 December 2026.
 
 ## Who we are
 
@@ -15,12 +15,12 @@ Everything below is stored on your phone, in the app's own database. Android Aut
 - **What you enter:**
   - vehicles, including an optional registration number
   - an optional profile: your name (to greet you), and date of birth (only to show your age on the profile page)
-  - fuel fills (with the position at that moment, if you leave "Save the location" on)
+  - fuel fills (no position is saved with them; fills made in earlier versions keep theirs)
   - notes, as text only
   - trips, home zones and never-record zones
   - your settings
 - **Voice notes** are turned into text on the phone. No audio is saved.
-- **Receipt photos** are read on the phone and deleted straight away. No image is saved.
+- **Photos** of receipts, or ones you read a note from, are read on the phone and deleted straight away. No image is saved.
 - **A short error log** of the last 10 problems. It never contains a location, and it is never sent or backed up.
 
 ## Why it is used
@@ -29,9 +29,9 @@ Only to run the app's own features: drawing your trips and fog map, working out 
 
 ## Permissions
 
-- **Location, including "Allow all the time":** to record trips while the phone is locked. Two optional features also use it in the background, and both are off until you turn them on: Travel mode (see What leaves the phone), and the "Log fuel?" reminder, which compares your recorded stops with places where you logged fuel, on the phone only.
+- **Location, including "Allow all the time":** to record trips while the phone is locked. One optional feature also uses it in the background, and it is off until you turn it on: Travel mode (see What leaves the phone).
 - **Notifications:** the recording notification and the reminders you switch on.
-- **Camera or a picture you choose:** only when you scan a receipt.
+- **Camera or a picture you choose:** only when you scan a receipt or read text into a note.
 - **Microphone:** only while you dictate a note.
 - **Network access, and a service that keeps recording** (also after the phone restarts): these do not ask you.
 
@@ -52,7 +52,7 @@ You can stop recording at any time. Settings > Storage > Delete my data removes 
 - **Signing in.** Microsoft or Google handles your password; the app never sees it. Any sign-in token the app keeps is in the phone's secure storage.
 - **App name and version** are sent with OpenStreetMap requests, as those services require.
 - Microsoft, Google, OpenFreeMap and the OpenStreetMap servers handle what they receive under their own privacy policies. They may process it outside your country.
-- **Google ML Kit** reads receipt photos on the phone. It sends Google technical details for diagnostics: phone model and Android version, app package and version, per-install identifiers, scan timing, image size and format, and error codes, over HTTPS. Google's disclosure does not list the photo or the recognised text among them (developers.google.com/ml-kit/android-data-disclosure, last modified 14 May 2025, read 24 November 2026).
+- **Google ML Kit** reads those photos on the phone. It sends Google technical details for diagnostics: phone model and Android version, app package and version, per-install identifiers, scan timing, image size and format, and error codes, over HTTPS. Google's disclosure does not list the photo or the recognised text among them (developers.google.com/ml-kit/android-data-disclosure, last modified 14 May 2025, read 24 November 2026).
 
 We add no analytics, no advertising and no tracking SDKs of our own.
 
