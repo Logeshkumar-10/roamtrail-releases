@@ -6,7 +6,7 @@ A personal travel tracker for Android. RoamTrail records where you go, clears a 
 
 <!-- Hero image goes here (release phase R3). -->
 
-This page has the app's downloads, release notes, [privacy policy](PRIVACY.md), [terms of service](TERMS.md) and [how to delete your data](DELETE-DATA.md). The app is not on Google Play.
+This page has the app's downloads, release notes, [privacy policy](PRIVACY.md), [terms of service](TERMS.md) and [how to delete your data](DELETE-DATA.md).
 
 **For ages 18 and over.** The terms of service are shown in the app, on the first screen and in Settings > About. Starting the app means you agree to them.
 
@@ -28,7 +28,7 @@ This page has the app's downloads, release notes, [privacy policy](PRIVACY.md), 
 
 1. Open **[Releases](../../releases/latest)** on your Android phone and download `RoamTrail-<version>.apk`.
 2. Open the downloaded file. If Android asks, allow your browser or file manager to **install unknown apps**.
-3. Google Play Protect may warn you or offer to scan the app, because it is not from the Play Store. See [Troubleshooting](#troubleshooting).
+3. Your phone may show a security warning or offer to scan the app, because you downloaded it from a web page. See [Troubleshooting](#troubleshooting).
 4. Open RoamTrail and follow the four setup screens. Nothing is recorded until you tap **Start tracking**.
 
 Android 7.0 or newer and a 64-bit ARM processor (arm64-v8a) are needed; most recent phones have one. The download is about 60 MB. From 0.1.6, 32-bit phones are not supported; [0.1.5](../../releases/tag/v0.1.5) is the last version for them.
@@ -42,9 +42,9 @@ Download the newer APK from Releases and install it over the old one. Your trips
 Screens and button names differ between Android versions and phone brands.
 
 - **"Install unknown apps":** Android blocks installs from a browser or file manager until you allow it. When the message appears, open the settings it offers, turn the permission on for that app, then open the APK again. You can turn it off afterwards.
-- **Play Protect warning:** Play Protect may say it has not seen this app before, with the choices **Scan app** and **Don't install app**. Choose **Scan app** and follow the result. Only install a file downloaded from this page.
+- **Security warning:** your phone may say it has not seen this app before, with the choices **Scan app** and **Don't install app**. Choose **Scan app** and follow the result. Only install a file downloaded from this page.
 - **"App not installed as package appears to be invalid":** the downloaded file may be damaged, even when its size looks right. Delete it, download it again on a stable connection and wait for the download to finish. If it fails again, try another browser. You do not need to uninstall RoamTrail; uninstalling deletes the trips stored on the phone.
-- **"Restricted by Advanced Protection":** your phone has Advanced Protection turned on, which blocks installing apps from outside the Play Store. This is your own security setting. If you choose to turn it off to install or update, turn it on again afterwards.
+- **"Restricted by Advanced Protection":** your phone has Advanced Protection turned on, which blocks installing apps downloaded from the web. This is your own security setting. If you choose to turn it off to install or update, turn it on again afterwards.
 - **Recording stops by itself:** some phone brands stop apps to save battery. In RoamTrail, open Settings > Tracking, use **Open battery settings** or **Open app settings**, and let RoamTrail run in the background. Some brands add extra switches, for example Autostart or Sleeping apps.
 - **Nothing is recorded:** check that location access is **Allow all the time** and that you tapped **Start tracking**.
 
@@ -52,6 +52,8 @@ Screens and button names differ between Android versions and phone brands.
 
 | Version | Date        | What changed                                                                                                   | Size   | Checked on a phone           |
 | ------- | ----------- | -------------------------------------------------------------------------------------------------------------- | ------ | ---------------------------- |
+| 0.1.9   | 20 Dec 2026 | Trip times and replay fixes, account choice at sign-in, Timeline fixes, and the 0.1.8 changes.                 | 60 MB  | In part, test builds         |
+| 0.1.8   | 12 Dec 2026 | Note dates and photos, fuel log changes, backup and crash fixes.                                               | 60 MB  | In part, test builds         |
 | 0.1.7   | 4 Dec 2026  | Updated software packages. No new features.                                                                    | 60 MB  | In part: update, map, backup |
 | 0.1.6   | 1 Dec 2026  | Smaller download, for 64-bit ARM phones only.                                                                  | 60 MB  | In part: installs, opens     |
 | 0.1.5   | 1 Dec 2026  | Flights, trip times and replay, Timeline layout, metro and bus fixes, screen fixes, faster downloads, privacy. | 185 MB | In part, development build   |
