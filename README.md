@@ -52,6 +52,7 @@ Screens and button names differ between Android versions and phone brands.
 
 | Version | Date        | What changed                                                                                                   | Size   | Checked on a phone           |
 | ------- | ----------- | -------------------------------------------------------------------------------------------------------------- | ------ | ---------------------------- |
+| 0.1.10  | 22 Dec 2026 | Location messages, walking and GPS jump fixes, restore, city percentage and boundary drawing fixes.            | 60 MB  | Not yet                      |
 | 0.1.9   | 20 Dec 2026 | Trip times and replay fixes, account choice at sign-in, Timeline fixes, and the 0.1.8 changes.                 | 60 MB  | In part, test builds         |
 | 0.1.8   | 12 Dec 2026 | Note dates and photos, fuel log changes, backup and crash fixes.                                               | 60 MB  | In part, test builds         |
 | 0.1.7   | 4 Dec 2026  | Updated software packages. No new features.                                                                    | 60 MB  | In part: update, map, backup |
@@ -69,12 +70,15 @@ Full notes for each version are under [Releases](../../releases).
 Each release page shows the SHA-256 of its APK. To compare on Windows, run this in PowerShell, in the folder with the file:
 
 ```powershell
-Get-FileHash .\RoamTrail-0.1.5.apk -Algorithm SHA256
+Get-FileHash .\RoamTrail-0.1.9.apk -Algorithm SHA256
 ```
 
 The result must match the line for your version (capital or small letters do not matter):
 
 ```text
+256429516e0bd0f7d95bee0a1e55426333229f24d1e569521cdf147902a2f658  RoamTrail-0.1.9.apk
+fbd4fe5c405dffaf5d2f6b7bdf55baa66891594efa7bcb3cfa4b0eebc310ca25  RoamTrail-0.1.7.apk
+3a805da984ed31b8dfe916ab9b34b275f49200cf97e415b6a112e0b30e95e5b7  RoamTrail-0.1.6.apk
 503b12b19380cbb306f43ad5c84193a5998fecca129eac97e2ee51c2da2faaf1  RoamTrail-0.1.5.apk
 eaea53f5971ec511e580bc40207a14aa5595009e6edc050ba77dc59ab4665c9d  RoamTrail-0.1.4.apk
 859b009861bec2fee91a4a07d5a3307c83941a7187b9708d7786679dabae8d1e  RoamTrail-0.1.3.apk
