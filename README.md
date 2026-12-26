@@ -6,7 +6,9 @@ A personal travel tracker for Android. RoamTrail records where you go, clears a 
 
 <!-- Hero image goes here (release phase R3). -->
 
-This page has the app's downloads, release notes, [privacy policy](PRIVACY.md), [terms of service](TERMS.md) and [how to delete your data](DELETE-DATA.md).
+**[Get RoamTrail on Google Play](https://play.google.com/store/apps/details?id=com.logesh.roamtrail)**
+
+This page has release notes, [privacy policy](PRIVACY.md), [terms of service](TERMS.md) and [how to delete your data](DELETE-DATA.md).
 
 **For ages 18 and over.** The terms of service are shown in the app, on the first screen and in Settings > About. Starting the app means you agree to them.
 
@@ -24,27 +26,19 @@ This page has the app's downloads, release notes, [privacy policy](PRIVACY.md), 
 
 <!-- Screenshots go here (release phase R3). -->
 
-## Install
+## Install and update
 
-1. Open **[Releases](../../releases/latest)** on your Android phone and download `RoamTrail-<version>.apk`.
-2. Open the downloaded file. If Android asks, allow your browser or file manager to **install unknown apps**.
-3. Your phone may show a security warning or offer to scan the app, because you downloaded it from a web page. See [Troubleshooting](#troubleshooting).
-4. Open RoamTrail and follow the four setup screens. Nothing is recorded until you tap **Start tracking**.
+1. On your Android phone, open **[RoamTrail on Google Play](https://play.google.com/store/apps/details?id=com.logesh.roamtrail)** and tap **Install**.
+2. Follow the four setup screens. Nothing is recorded until you tap **Start tracking**.
 
-Android 7.0 or newer and a 64-bit ARM processor (arm64-v8a) are needed; most recent phones have one. The download is about 60 MB. From 0.1.6, 32-bit phones are not supported; [0.1.5](../../releases/tag/v0.1.5) is the last version for them.
+Android 7.0 or newer and a 64-bit ARM processor are needed; most recent phones have one. Update RoamTrail in Google Play, like your other apps. Your trips and settings stay.
 
-## Update
-
-Download the newer APK from Releases and install it over the old one. Your trips and settings are kept.
+**Installed from a downloaded file (APK)?** Read [how to move to Google Play](https://roamtrail.in/docs/install-and-update/#if-you-installed-roamtrail-from-a-file) before you uninstall anything: uninstalling removes your data from the phone.
 
 ## Troubleshooting
 
 Screens and button names differ between Android versions and phone brands.
 
-- **"Install unknown apps":** Android blocks installs from a browser or file manager until you allow it. When the message appears, open the settings it offers, turn the permission on for that app, then open the APK again. You can turn it off afterwards.
-- **Security warning:** your phone may say it has not seen this app before, with the choices **Scan app** and **Don't install app**. Choose **Scan app** and follow the result. Only install a file downloaded from this page.
-- **"App not installed as package appears to be invalid":** the downloaded file may be damaged, even when its size looks right. Delete it, download it again on a stable connection and wait for the download to finish. If it fails again, try another browser. You do not need to uninstall RoamTrail; uninstalling deletes the trips stored on the phone.
-- **"Restricted by Advanced Protection":** your phone has Advanced Protection turned on, which blocks installing apps downloaded from the web. This is your own security setting. If you choose to turn it off to install or update, turn it on again afterwards.
 - **Recording stops by itself:** some phone brands stop apps to save battery. In RoamTrail, open Settings > Tracking, use **Open battery settings** or **Open app settings**, and let RoamTrail run in the background. Some brands add extra switches, for example Autostart or Sleeping apps.
 - **Nothing is recorded:** check that location access is **Allow all the time** and that you tapped **Start tracking**.
 
@@ -64,30 +58,6 @@ Screens and button names differ between Android versions and phone brands.
 | 0.1.1   | 24 Nov 2026 | First public download; fixes a crash at start and Microsoft sign-in.                                           | 185 MB |
 
 Full notes for each version are under [Releases](../../releases).
-
-## Check your download
-
-Each release page shows the SHA-256 of its APK. To compare on Windows, run this in PowerShell, in the folder with the file:
-
-```powershell
-Get-FileHash .\RoamTrail-0.1.10.apk -Algorithm SHA256
-```
-
-The result must match the line for your version (capital or small letters do not matter):
-
-```text
-ecbd52673d71c24cff0948662d15b1d6052c39536e90d031be8db13aba066f11  RoamTrail-0.1.10.apk
-256429516e0bd0f7d95bee0a1e55426333229f24d1e569521cdf147902a2f658  RoamTrail-0.1.9.apk
-fbd4fe5c405dffaf5d2f6b7bdf55baa66891594efa7bcb3cfa4b0eebc310ca25  RoamTrail-0.1.7.apk
-3a805da984ed31b8dfe916ab9b34b275f49200cf97e415b6a112e0b30e95e5b7  RoamTrail-0.1.6.apk
-503b12b19380cbb306f43ad5c84193a5998fecca129eac97e2ee51c2da2faaf1  RoamTrail-0.1.5.apk
-eaea53f5971ec511e580bc40207a14aa5595009e6edc050ba77dc59ab4665c9d  RoamTrail-0.1.4.apk
-859b009861bec2fee91a4a07d5a3307c83941a7187b9708d7786679dabae8d1e  RoamTrail-0.1.3.apk
-3750c41f2c72b3f7a3b0c9d3adc5d4156f90648ffae5bc08d5e9c895fc8a737b  RoamTrail-0.1.2.apk
-b9a1b58e1a2979dc4f60385da43e1a26012e1d5860b9977dcfd50e22bc80a262  RoamTrail-0.1.1.apk
-```
-
-For a newer version, use the checksum on its release page.
 
 ## Good to know
 
@@ -110,7 +80,7 @@ More about the app is at **[roamtrail.in](https://roamtrail.in/)**:
 
 - [Features](https://roamtrail.in/features/)
 - [User guides](https://roamtrail.in/docs/)
-- [Download](https://roamtrail.in/download/)
+- [Google Play](https://play.google.com/store/apps/details?id=com.logesh.roamtrail)
 - [Support](https://roamtrail.in/support/)
 
 ## Contact
