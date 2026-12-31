@@ -1,6 +1,6 @@
 # RoamTrail privacy policy
 
-Last updated: 12 December 2026.
+Last updated: 31 December 2026.
 
 ## Who we are
 
@@ -55,6 +55,8 @@ You can stop recording at any time. Settings > Storage > Delete my data removes 
 - **Google ML Kit** reads those photos on the phone. It sends Google technical details for diagnostics: phone model and Android version, app package and version, per-install identifiers, scan timing, image size and format, and error codes, over HTTPS. Google's disclosure does not list the photo or the recognised text among them (developers.google.com/ml-kit/android-data-disclosure, last modified 14 May 2025, read 24 November 2026).
 
 We add no analytics, no advertising and no tracking SDKs of our own.
+
+This policy covers the app. The RoamTrail website (roamtrail.in) uses Google Analytics; see [Website analytics](https://roamtrail.in/website-privacy/).
 
 ## Your choices
 
